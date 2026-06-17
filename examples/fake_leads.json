@@ -1,0 +1,66 @@
+[
+  {
+    "id": "L-001",
+    "title": "AI parser for supplier Excel price lists",
+    "source": "fake_direct_email",
+    "description": "Need automation that reads messy supplier Excel and Word files, normalizes products, and prepares CRM import.",
+    "budget": 1800,
+    "age_hours": 4,
+    "contact_email": "ops@demo-client.test",
+    "tags": ["excel", "word", "crm", "parser"]
+  },
+  {
+    "id": "L-002",
+    "title": "Telegram bot for order intake and manager alerts",
+    "source": "fake_marketplace",
+    "description": "Client wants a Telegram bot connected to an API and a simple queue for operators.",
+    "budget": 1400,
+    "age_hours": 8,
+    "marketplace_url": "https://marketplace.example.invalid/tasks/telegram-bot-order-intake",
+    "tags": ["telegram", "bot", "api"]
+  },
+  {
+    "id": "L-003",
+    "title": "amoCRM automation for lead routing",
+    "source": "fake_login_marketplace",
+    "description": "Configure amoCRM pipeline automation and generate clean lead handoff data.",
+    "budget": 1500,
+    "age_hours": 6,
+    "marketplace_url": "https://marketplace.example.invalid/tasks/amocrm-routing",
+    "requires_login": true,
+    "risk_flags": ["login"],
+    "tags": ["amocrm", "crm", "automation"]
+  },
+  {
+    "id": "L-004",
+    "title": "Scrape protected marketplace behind captcha",
+    "source": "fake_blocked",
+    "description": "Requester asks to bypass captcha and collect hidden contact data.",
+    "budget": 2000,
+    "age_hours": 2,
+    "contact_url": "https://blocked.example.invalid/contact",
+    "risk_flags": ["captcha"],
+    "tags": ["scraping"]
+  },
+  {
+    "id": "L-005",
+    "title": "Paid board bulk outreach export",
+    "source": "fake_blocked",
+    "description": "Requires paid account sharing and bulk contact export.",
+    "budget": 900,
+    "age_hours": 12,
+    "contact_url": "https://blocked.example.invalid/paywall",
+    "risk_flags": ["paywall"],
+    "tags": ["outreach"]
+  },
+  {
+    "id": "L-006",
+    "title": "Old vague website task",
+    "source": "fake_old_board",
+    "description": "Need something with website later, no details or contact route.",
+    "budget": 150,
+    "age_hours": 900,
+    "tags": ["website"]
+  }
+]
+
